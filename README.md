@@ -4,3 +4,4 @@
 - Spirit of Half-Life v0.5
 - Spirit of Half-Life v0.6
 - Spirit of Half-Life v0.6.1
+- Spirit of Half-Life v0.6.3
