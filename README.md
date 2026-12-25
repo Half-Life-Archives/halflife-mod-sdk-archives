@@ -2,7 +2,7 @@
 
 ## About The Project
 
-This repository contains Half-Life 1 mod SDK archives. See [Releases](https://github.com/malortie/halflife-mod-sdk-archives/releases) for downloads.
+This repository contains Half-Life 1 mod SDK archives. See [Releases](https://github.com/Half-Life-Archives/halflife-mod-sdk-archives/releases) for downloads.
 
 ## Included
 
